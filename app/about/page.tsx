@@ -45,16 +45,13 @@ export default function About() {
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="text-md text-black text-balance font-sans font-light text-left"
             >
-              I'm a technical project manager who leans into the messy,
-              cross-functional problems most people would rather route around.
-              My approach comes out of a collision of software engineering and
-              data science, grounded by a creative perspective shaped by film
-              and photography. I'm at my best going deep into the details to
-              build the frameworks and workflows that turn friction into clarity
-              and momentum. I value the discipline of the small wins, because
-              that's how you get the big, systemic shifts. In the end, I want to
-              use these tools to build systems that solve real problems and
-              leave something better behind.
+              Delivery and implementation manager with 60-plus client
+              engagements for 8 to 10 recurring clients, including a 29-project
+              program across 14-plus active sites. Owns scope, timelines, and
+              acceptance criteria from SOW through sign-off, holding one quality
+              standard across multiple live locations. Technical enough to work
+              directly with engineering teams and translate requirements for
+              business stakeholders.
             </motion.p>
           </div>
 
@@ -74,11 +71,11 @@ export default function About() {
             <div className="divide-y divide-border/10">
               {[
                 {
-                  title: "Product and Content Lead",
+                  title: "Delivery Lead and Project Manager",
                   company: "WhiteCoatLab",
-                  years: "2023 to Present",
+                  years: "2022 to Present",
                   detail:
-                    "I founded WhiteCoatLab and run it as the single point of accountability for client delivery, from the first scope conversation to final handoff. Across 60+ projects for 8 to 10 clients, I've defined scope, timelines, and acceptance criteria, and coordinated design, engineering, and content teams to ship work that holds up. I built the review gates and clear up-front scope that keep revisions to 2 or 3 rounds without giving up quality, led the whitecoatlab.co re-architecture from scope to launch as a mobile-first React build with CI/CD on GitHub Actions and Cloudflare, and earned enough trust along the way that one client came back for 29 separate projects over two years.",
+                    "I manage client delivery at WhiteCoatLab, a content and digital product studio that works mostly with recurring clients. I'm involved from the first scope conversation through final sign-off, which means defining what we're building, setting the timeline and acceptance criteria, and coordinating design, engineering, and content so the work lands the way it was agreed on. Most of what keeps a project on track happens early, so I put the effort into clear scope and review gates up front. That's a big part of why clients come back, including one that returned for 29 projects over two years.",
                 },
                 {
                   title: "Software Engineer · Apprentice",
@@ -238,18 +235,20 @@ export default function About() {
                         Hard Skills
                       </h3>
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        {[hardSkillsCol1, hardSkillsCol2, hardSkillsCol3].map((col) => (
-                          <div key={col.label}>
-                            <p className="text-[11px] text-black/40 uppercase tracking-widest font-sans mb-2">
-                              {col.label}
-                            </p>
-                            <div className="text-[12px] sm:text-[13px] md:text-[14px] text-black/70 leading-relaxed font-light">
-                              {col.skills.map((skill, index) => (
-                                <p key={index}>{skill}</p>
-                              ))}
+                        {[hardSkillsCol1, hardSkillsCol2, hardSkillsCol3].map(
+                          (col) => (
+                            <div key={col.label}>
+                              <p className="text-[11px] text-black/40 uppercase tracking-widest font-sans mb-2">
+                                {col.label}
+                              </p>
+                              <div className="text-[12px] sm:text-[13px] md:text-[14px] text-black/70 leading-relaxed font-light">
+                                {col.skills.map((skill, index) => (
+                                  <p key={index}>{skill}</p>
+                                ))}
+                              </div>
                             </div>
-                          </div>
-                        ))}
+                          ),
+                        )}
                       </div>
                     </div>
 
